@@ -1,8 +1,0 @@
-# Ignore large build artifacts and binaries
-setup_wizard.exe
-setup_wizard.obj
-aura_taskbar.exe
-aura_taskbar.obj
-
-# Track the headless image using Git LFS
-system.img
